@@ -28,7 +28,7 @@ print(dec)
 
 
 ***
-- Here is a complete example here :
+- Here is a complete example :
 
 ```python
 # importing the class from the module
