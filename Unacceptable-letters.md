@@ -9,7 +9,7 @@
 LIST = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "é", "è", "ç", "à"]
 ```
 
-- The owner created an another list so if the algorithm can't encrypt the char its going to take the same idex char from the other list :
+- The owner created an another list so if the algorithm can't encrypt the char its going to take the same index char from the other list :
 ```python
 APPL = ["Д", "Ь", "ξ", "Δ", "Э", "Ч", "Б", "Ц", "φ", "Г", "χ", "π", "ψ" ,"И" ,"Ю", "Ω", "₤", "$", "У", "Й"]
 ```
