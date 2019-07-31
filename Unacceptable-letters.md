@@ -14,7 +14,7 @@ LIST = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O
 APPL = ["Д", "Ь", "ξ", "Δ", "Э", "Ч", "Б", "Ц", "φ", "Г", "χ", "π", "ψ" ,"И" ,"Ю", "Ω", "₤", "$", "У", "Й"]
 ```
 
-- Some of the uppercase letters can be encrypted without replaceing it
+- Some of the uppercase letters can be encrypted without replacing it
 
 ### Advantage :
 - You can also change the chars on the ``APPL`` List
