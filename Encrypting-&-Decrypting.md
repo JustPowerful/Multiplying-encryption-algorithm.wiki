@@ -1,6 +1,6 @@
 ## Encryption & Decryption methods :
 
-- MEA encryption/decryption script is not complicated you need just to import the module ``mea.py`` :
+- MEA encryption/decryption script is not complicated you need to import the module ``mea.py`` :
 
 ```python
 import mea
