@@ -42,3 +42,7 @@ enc = engine.encrypt("Hello")
 
 # decrypting the encrypted variable 'enc'
 dec = engine.decrypt(enc)
+
+# display the output
+print(enc) # encrypted
+print(dec) # decrypted
